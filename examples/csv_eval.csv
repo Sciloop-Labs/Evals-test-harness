@@ -1,0 +1,4 @@
+id,problem,answer
+p1,"A particle moves in a circle of radius $r$ with constant speed $v$. What is the centripetal acceleration?","\\frac{v^2}{r}"
+p2,"A spring with spring constant $k$ is stretched by a distance $x$. What is the potential energy stored?","\\frac{1}{2}kx^2"
+p3,"A car travels at constant velocity $v$ for time $t$. What is the distance traveled?","vt"

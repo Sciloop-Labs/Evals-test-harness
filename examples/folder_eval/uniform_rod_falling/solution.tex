@@ -1,0 +1,50 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath, amssymb}
+\usepackage{geometry}
+\geometry{margin=1in}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\section*{Uniform Rod Falling from Horizontal Solution}
+
+\paragraph{(a) Angular velocity when vertical.}
+We use conservation of energy. When the rod is horizontal, its center of mass is at height $L/2$ above the pivot. When the rod is vertical, the center of mass is at height zero. The change in gravitational potential energy is
+\[
+\Delta U = -mg \frac{L}{2}.
+\]
+This equals the gain in rotational kinetic energy. The moment of inertia of a uniform rod about one end is $I = \frac{1}{3}mL^2$. Thus
+\[
+\frac{1}{2} I \omega^2 = mg \frac{L}{2}
+\quad\Rightarrow\quad
+\frac{1}{2} \cdot \frac{1}{3} mL^2 \omega^2 = \frac{mgL}{2}.
+\]
+Solving for $\omega$,
+\[
+\omega^2 = \frac{3g}{L}
+\quad\Rightarrow\quad
+\omega = \sqrt{\frac{3g}{L}}.
+\]
+\[
+\boxed{\omega = \sqrt{\frac{3g}{L}}}.
+\]
+
+\paragraph{(b) Angular acceleration when horizontal.}
+Just after release, the rod is horizontal. The torque about the pivot is $\tau = mg \frac{L}{2}$ (gravity acts at the center of mass). Using $\tau = I \alpha$ with $I = \frac{1}{3}mL^2$,
+\[
+\alpha = \frac{\tau}{I} = \frac{mgL/2}{mL^2/3} = \frac{3g}{2L}.
+\]
+\[
+\boxed{\alpha = \frac{3g}{2L}}.
+\]
+
+\paragraph{(c) Speed of the free end when vertical.}
+When the rod reaches the vertical position, its angular velocity is $\omega = \sqrt{2g/L}$ from part (a). The free end is at distance $L$ from the pivot, so its speed is
+\[
+v = \omega L = \sqrt{\frac{3g}{L}} \cdot L = \sqrt{3gL}.
+\]
+\[
+\boxed{v = \sqrt{3gL}}.
+\]
+
+\end{document}

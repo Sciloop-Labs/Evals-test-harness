@@ -1,0 +1,3 @@
+{"id": "1", "problem_latex": "A uniform rod of length $L$ and mass $m$ is pivoted at one end and allowed to fall from a horizontal position. What is the angular velocity of the rod when it reaches the vertical position?", "reference_latex": "\\sqrt{\\frac{3g}{L}}"}
+{"id": "2", "problem_latex": "A block of mass $m$ is placed on an inclined plane with angle $\\theta$. If the coefficient of static friction is $\\mu_s$, what is the maximum angle $\\theta$ before the block starts to slide?", "reference_latex": "\\arctan(\\mu_s)"}
+{"id": "3", "problem_latex": "Two identical springs, each with spring constant $k$, are connected in series. What is the effective spring constant of the combination?", "reference_latex": "\\frac{k}{2}"}
